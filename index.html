@@ -48,9 +48,9 @@
   --studio-low: #d0d4d5;        /* also the colour the canvas fades to under the parts */
   --paper: #e3e6e6;
   --ink: #101415;
-  --ink-2: #364043;
-  --ink-3: #5a6467;
-  --rule: rgba(16, 20, 21, .22);
+  --ink-2: #242d30;
+  --ink-3: #3d474a;
+  --rule: rgba(16, 20, 21, .30);
   --copper: #7a4426;            /* the wiring inside the head */
   --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, Arial, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -528,8 +528,9 @@ body.is-locked { overflow: hidden; }
                 <li><span class="year">2012</span><span>AlexNet wins ImageNet, and deep learning takes off.</span></li>
                 <li><span class="year">2017</span><span>“Attention Is All You Need” introduces the Transformer.</span></li>
                 <li><span class="year">2022</span><span>ChatGPT puts large language models in everyone’s hands.</span></li>
+                <li><span class="year">2025</span><span>Reasoning models and coding agents shift AI from chat to multi-step work.</span></li>
               </ol>
-              <p class="cite"><b>Sources</b>Turing, 1950 · McCarthy et al., 1955/2006 · Campbell et al., 2002 · Krizhevsky et al., 2012 · Vaswani et al., 2017 · OpenAI, 2022</p>
+              <p class="cite"><b>Sources</b>Turing, 1950 · McCarthy et al., 1955/2006 · Campbell et al., 2002 · Krizhevsky et al., 2012 · Vaswani et al., 2017 · OpenAI, 2022 · Stack Overflow, 2025</p>
             </div>
           </article>
 
@@ -586,6 +587,7 @@ body.is-locked { overflow: hidden; }
                 <li><b>Tests and documentation:</b> the work that often gets skipped.</li>
                 <li><b>Learning:</b> unfamiliar code, libraries and concepts, explained.</li>
               </ul>
+              <p class="note">Over 80% of developers now use or plan to use AI tools, yet only about a third trust their accuracy — human review still decides what ships.</p>
               <p class="cite"><b>Sources</b>Stack Overflow, 2025 · Peng et al., 2023</p>
             </div>
           </article>
@@ -601,6 +603,7 @@ body.is-locked { overflow: hidden; }
                 <li><b>Attend:</b> transformer layers weigh how the tokens relate to each other.</li>
                 <li><b>Predict:</b> the model scores every possible next token and picks one.</li>
               </ol>
+              <p class="note">Modern systems add search, tools and reasoning steps on top — the core model still predicts tokens.</p>
               <p class="cite"><b>Sources</b>Vaswani et al., 2017 · OpenAI, n.d.</p>
             </div>
           </article>
@@ -612,7 +615,7 @@ body.is-locked { overflow: hidden; }
               <p class="tag">Basic</p>
               <p class="prompt">Write a method that reads a file.</p>
               <p class="tag">Technical</p>
-              <p class="prompt is-better">You are a senior C# developer working with .NET 8. Write an async method ReadOrdersAsync(string path, CancellationToken ct) that streams a UTF-8 CSV file line by line and returns IAsyncEnumerable&lt;Order&gt;. Skip malformed rows and log them with ILogger. Never load the whole file into memory. Return only the code, with XML doc comments.</p>
+              <p class="prompt is-better">You are a senior C# developer working with .NET 10. Write an async method ReadOrdersAsync(string path, CancellationToken ct) that streams a UTF-8 CSV file line by line and returns IAsyncEnumerable&lt;Order&gt;. Skip malformed rows and log them with ILogger. Never load the whole file into memory. Return only the code, with XML doc comments.</p>
               <p class="note">Role · Task · Constraints · Output format: the same model, a far better answer.</p>
               <p class="cite"><b>Sources</b>Anthropic, n.d. · Microsoft, n.d.</p>
             </div>
